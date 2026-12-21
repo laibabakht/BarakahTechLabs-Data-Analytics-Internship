@@ -1,0 +1,11 @@
+Column,Missing_Values,Data_Type,Unique_Values
+transaction_id,0,str,10000
+item,0,string,9
+quantity,0,float64,5
+price_per_unit,0,float64,6
+total_spent,0,float64,17
+payment_method,0,string,4
+location,0,string,3
+transaction_date,460,datetime64[us],365
+calculated_total,0,float64,17
+total_mismatch,0,bool,2

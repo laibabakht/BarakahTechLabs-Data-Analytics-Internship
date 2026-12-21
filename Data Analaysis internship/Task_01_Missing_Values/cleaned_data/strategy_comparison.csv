@@ -1,0 +1,8 @@
+,Remaining Rows,Remaining Missing Values
+Original,4362,6716
+Forward Fill,4362,8
+Mean,4362,4100
+Median,4362,4100
+Mode,4362,2616
+Combined,4362,0
+Row Dropping,540,0
